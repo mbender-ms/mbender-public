@@ -9,4 +9,4 @@ Explore, learn from, and contribute to the projects and resources shared here.
 ## Contact
 
 - Email: [info@bentech.net](mailto:info@bentech.net)
-- LinkedIn: [Michael Bender](https://linkedin.com/ln/michaelebender)
+- LinkedIn: [Michael Bender](https://linkedin.com/in/michaelebender)
